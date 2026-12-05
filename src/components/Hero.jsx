@@ -16,9 +16,9 @@ export default function Hero() {
       {/* ════════════════ DESKTOP ════════════════ */}
       <div className="hidden lg:flex">
 
-        {/* ── Left: white text column ── */}
-        <div className="flex items-center w-[46%] bg-white px-14 xl:px-20 py-10">
-          <div className="w-full max-w-[480px]">
+        {/* ── Left: white text column — text flush to the right near the image ── */}
+        <div className="flex items-center justify-end w-[46%] bg-white pl-8 pr-10 xl:pr-14 py-10">
+          <div className="w-full max-w-[440px]">
 
             <p className="text-[#E8600A] text-[13px] font-semibold uppercase tracking-[3px] mb-4">
               Good Food | Good Mood
