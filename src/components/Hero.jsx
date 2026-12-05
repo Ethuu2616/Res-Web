@@ -17,7 +17,7 @@ export default function Hero() {
       <div className="hidden lg:flex">
 
         {/* ── Left: white text column ── */}
-        <div className="flex items-center w-[46%] bg-white px-10 xl:px-16 py-10">
+        <div className="flex items-center w-[46%] bg-white px-14 xl:px-20 py-10">
           <div className="w-full max-w-[480px]">
 
             <p className="text-[#E8600A] text-[13px] font-semibold uppercase tracking-[3px] mb-4">
@@ -69,12 +69,12 @@ export default function Hero() {
           </div>
         </div>
 
-        {/* ── Right: image — no border, no shadow, no radius ── */}
-        <div className="relative flex-1 self-stretch overflow-hidden">
+        {/* ── Right: image — full image visible, no crop, no border/shadow/radius ── */}
+        <div className="relative flex-1 self-stretch overflow-hidden bg-white">
           <img
             src={heroImg}
             alt="Delicious food spread with baked paneer, vegetables, pasta and naan"
-            className="absolute inset-0 w-full h-full object-cover object-left-top"
+            className="absolute inset-0 w-full h-full object-contain object-center"
             loading="eager"
           />
           {/* 30+ badge */}
