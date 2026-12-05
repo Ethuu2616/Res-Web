@@ -1,4 +1,5 @@
 import { UtensilsCrossed, CalendarDays, Leaf, ChefHat, Heart } from 'lucide-react'
+import heroImg from '/hero-food-transparent.png'
 
 const features = [
   { Icon: Leaf,    label: 'Fresh Ingredients' },
@@ -12,12 +13,12 @@ export default function Hero() {
   return (
     <section id="home" className="relative bg-white overflow-hidden" aria-label="Hero section">
 
-      {/* ── Desktop ── */}
-      <div className="hidden lg:flex min-h-[580px]">
+      {/* ════════════════ DESKTOP ════════════════ */}
+      <div className="hidden lg:flex min-h-[600px]">
 
-        {/* Left — text, strictly constrained */}
-        <div className="flex items-center justify-end w-[45%] bg-white pr-10 xl:pr-16 py-14 pl-6 xl:pl-10">
-          <div className="w-full max-w-[460px]">
+        {/* ── Left: white text column ── */}
+        <div className="flex items-center w-[46%] bg-white px-10 xl:px-16 py-14">
+          <div className="w-full max-w-[480px]">
 
             <p className="text-[#E8600A] text-[13px] font-semibold uppercase tracking-[3px] mb-4">
               Good Food | Good Mood
@@ -33,7 +34,7 @@ export default function Hero() {
               </span>
             </h1>
 
-            <p className="text-[#555555] text-[16px] leading-[1.7] mb-7">
+            <p className="text-[#555555] text-[16px] leading-[1.75] mb-7 max-w-[400px]">
               Experience a perfect blend of taste, quality, and ambience. Every dish is
               crafted with love and passion to bring joy to your table.
             </p>
@@ -68,15 +69,15 @@ export default function Hero() {
           </div>
         </div>
 
-        {/* Right — image fills remaining width, no border / shadow / radius */}
-        <div className="relative flex-1">
+        {/* ── Right: image — no border, no shadow, no radius ── */}
+        <div className="relative flex-1 overflow-hidden">
           <img
-            src="./hero-food-transparent.png"
-            alt="Beautiful food spread with baked paneer, roasted vegetables, pasta and naan"
+            src={heroImg}
+            alt="Delicious food spread with baked paneer, vegetables, pasta and naan"
             className="w-full h-full object-cover object-left-top"
             loading="eager"
           />
-          {/* Badge */}
+          {/* 30+ badge */}
           <div className="absolute top-8 right-8 w-[88px] h-[88px] rounded-full bg-white shadow-xl flex flex-col items-center justify-center text-center border-2 border-[#E8600A]">
             <span className="text-[#E8600A] font-bold text-[22px] leading-none">30+</span>
             <span className="text-[#151515] text-[9px] font-bold uppercase leading-tight mt-1 tracking-wide">
@@ -86,14 +87,15 @@ export default function Hero() {
         </div>
       </div>
 
-      {/* ── Mobile — text first, image below ── */}
-      <div className="lg:hidden">
+      {/* ════════════════ MOBILE ════════════════ */}
+      <div className="lg:hidden flex flex-col">
 
-        <div className="px-5 pt-9 pb-7 bg-white">
+        {/* Text first */}
+        <div className="px-5 pt-8 pb-6 bg-white">
           <p className="text-[#E8600A] text-[12px] font-semibold uppercase tracking-[3px] mb-3">
             Good Food | Good Mood
           </p>
-          <h1 className="font-playfair text-[38px] leading-[1.15] text-[#151515] font-bold mb-4">
+          <h1 className="font-playfair text-[36px] leading-[1.15] text-[#151515] font-bold mb-4">
             Delicious Food for{' '}
             <span
               className="text-[#E8600A] block"
@@ -102,20 +104,20 @@ export default function Hero() {
               Every Mood
             </span>
           </h1>
-          <p className="text-[#555555] text-[15px] leading-relaxed mb-6">
+          <p className="text-[#555555] text-[15px] leading-relaxed mb-5">
             Experience a perfect blend of taste, quality, and ambience. Every dish is crafted
             with love and passion to bring joy to your table.
           </p>
-          <div className="flex flex-wrap gap-3 mb-6">
+          <div className="flex flex-wrap gap-3 mb-5">
             <button
               onClick={() => scrollTo('#menu')}
-              className="flex items-center gap-2 bg-[#E8600A] text-white text-[13px] font-semibold uppercase tracking-wide px-5 py-3 rounded-[6px] hover:bg-[#cf5509] transition-colors"
+              className="flex items-center gap-2 bg-[#E8600A] text-white text-[12px] font-semibold uppercase tracking-wide px-5 py-2.5 rounded-[6px] hover:bg-[#cf5509] transition-colors"
             >
               <UtensilsCrossed size={14} /> Explore Menu
             </button>
             <button
               onClick={() => scrollTo('#reservation')}
-              className="flex items-center gap-2 border-2 border-[#E8600A] text-[#E8600A] text-[13px] font-semibold uppercase tracking-wide px-5 py-3 rounded-[6px] hover:bg-[#E8600A] hover:text-white transition-colors"
+              className="flex items-center gap-2 border-2 border-[#E8600A] text-[#E8600A] text-[12px] font-semibold uppercase tracking-wide px-5 py-2.5 rounded-[6px] hover:bg-[#E8600A] hover:text-white transition-colors"
             >
               <CalendarDays size={14} /> Book a Table
             </button>
@@ -134,16 +136,16 @@ export default function Hero() {
           </div>
         </div>
 
-        {/* Food image — full width, no border/radius/shadow */}
+        {/* Image below — no border, no radius, no shadow */}
         <div className="relative w-full">
           <img
-            src="./hero-food-transparent.png"
-            alt="Beautiful food spread with baked paneer, roasted vegetables and naan"
-            className="w-full h-[300px] object-cover object-top"
+            src={heroImg}
+            alt="Delicious food spread with baked paneer, vegetables and naan"
+            className="w-full h-[280px] sm:h-[380px] object-cover object-top"
             loading="eager"
           />
-          <div className="absolute top-4 right-4 w-[72px] h-[72px] rounded-full bg-white shadow-lg flex flex-col items-center justify-center text-center border-2 border-[#E8600A]">
-            <span className="text-[#E8600A] font-bold text-[18px] leading-none">30+</span>
+          <div className="absolute top-4 right-4 w-[70px] h-[70px] rounded-full bg-white shadow-lg flex flex-col items-center justify-center text-center border-2 border-[#E8600A]">
+            <span className="text-[#E8600A] font-bold text-[17px] leading-none">30+</span>
             <span className="text-[#151515] text-[8px] font-bold uppercase leading-tight mt-0.5">
               Signature<br />Dishes
             </span>
