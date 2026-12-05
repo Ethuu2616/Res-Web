@@ -14,10 +14,10 @@ export default function Hero() {
     <section id="home" className="relative bg-white overflow-hidden" aria-label="Hero section">
 
       {/* ════════════════ DESKTOP ════════════════ */}
-      <div className="hidden lg:flex min-h-[600px]">
+      <div className="hidden lg:flex">
 
         {/* ── Left: white text column ── */}
-        <div className="flex items-center w-[46%] bg-white px-10 xl:px-16 py-14">
+        <div className="flex items-center w-[46%] bg-white px-10 xl:px-16 py-10">
           <div className="w-full max-w-[480px]">
 
             <p className="text-[#E8600A] text-[13px] font-semibold uppercase tracking-[3px] mb-4">
@@ -70,11 +70,11 @@ export default function Hero() {
         </div>
 
         {/* ── Right: image — no border, no shadow, no radius ── */}
-        <div className="relative flex-1 overflow-hidden">
+        <div className="relative flex-1 self-stretch overflow-hidden">
           <img
             src={heroImg}
             alt="Delicious food spread with baked paneer, vegetables, pasta and naan"
-            className="w-full h-full object-cover object-left-top"
+            className="absolute inset-0 w-full h-full object-cover object-left-top"
             loading="eager"
           />
           {/* 30+ badge */}
