@@ -14,7 +14,7 @@ export default function Hero() {
     <section
       id="home"
       className="relative bg-white"
-      style={{ minHeight: "560px", maxHeight: "660px", overflowX: "hidden" }}
+      style={{ minHeight: "560px", maxHeight: "660px", overflow: "hidden" }}
       aria-label="Hero section"
     >
 
@@ -29,8 +29,8 @@ export default function Hero() {
           alignItems: "center",
           minHeight: "560px",
           maxHeight: "660px",
-          paddingTop: "48px",
-          paddingBottom: "48px",
+          paddingTop: "64px",
+          paddingBottom: "64px",
         }}
       >
 
@@ -130,7 +130,7 @@ export default function Hero() {
             src={heroImg}
             alt="Delicious food spread with grilled salmon, vegetables and naan"
             style={{
-              height: "615px",
+              height: "520px",
               width: "auto",
               maxWidth: "none",
               objectFit: "contain",
@@ -263,3 +263,4 @@ export default function Hero() {
     </section>
   )
 }
+

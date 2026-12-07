@@ -61,3 +61,16 @@ h1, h2, h3, h4, h5, h6 {
   .fade-up, .fade-up-delay-1, .fade-up-delay-2,
   .fade-up-delay-3, .fade-up-delay-4 { animation: none; }
 }
+
+/* About section responsive grid */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+  align-items: center;
+}
+@media (min-width: 1024px) {
+  .about-grid {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
