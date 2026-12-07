@@ -105,7 +105,7 @@ export default function Hero() {
           {/* Badge: top-right corner of the food */}
           <div style={{
             position: "absolute",
-            top: "0",
+            top: "-48px",
             left: "574px",
             width: "96px",
             height: "96px",
