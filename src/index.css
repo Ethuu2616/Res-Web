@@ -1,4 +1,4 @@
-@import "tailwindcss";
+﻿@import "tailwindcss";
 
 @theme {
   --color-primary: #E8600A;
@@ -8,44 +8,55 @@
   --color-cream: #F7F3EA;
   --color-border: #EEEEEE;
 
-  --font-playfair: 'Playfair Display', serif;
-  --font-dancing: 'Dancing Script', cursive;
-  --font-poppins: 'Poppins', sans-serif;
+  --font-playfair: "Playfair Display", serif;
+  --font-dancing: "Dancing Script", cursive;
+  --font-poppins: "Poppins", sans-serif;
 }
 
-.font-playfair { font-family: 'Playfair Display', serif; }
-.font-dancing  { font-family: 'Dancing Script', cursive; }
-.font-poppins  { font-family: 'Poppins', sans-serif; }
+.font-playfair { font-family: "Playfair Display", serif; }
+.font-dancing  { font-family: "Dancing Script", cursive; }
+.font-poppins  { font-family: "Poppins", sans-serif; }
+
+/* Shared container — every section uses this */
+.container-site {
+  width: 100%;
+  max-width: 1280px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+@media (min-width: 1024px) {
+  .container-site {
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+}
 
 * { box-sizing: border-box; }
-
 html { scroll-behavior: smooth; }
-
 body {
-  font-family: 'Poppins', sans-serif;
+  font-family: "Poppins", sans-serif;
   color: #555555;
   background: #ffffff;
   margin: 0;
   padding: 0;
+  overflow-x: hidden;
 }
-
 h1, h2, h3, h4, h5, h6 {
-  font-family: 'Playfair Display', serif;
+  font-family: "Playfair Display", serif;
   color: #151515;
 }
 
-/* Fade-up — always visible, never opacity:0 */
 @keyframes fadeUp {
   from { opacity: 1; transform: translateY(16px); }
   to   { opacity: 1; transform: translateY(0); }
 }
-
-.fade-up          { animation: fadeUp 0.55s ease both; }
-.fade-up-delay-1  { animation: fadeUp 0.55s ease 0.05s both; }
-.fade-up-delay-2  { animation: fadeUp 0.55s ease 0.15s both; }
-.fade-up-delay-3  { animation: fadeUp 0.55s ease 0.25s both; }
-.fade-up-delay-4  { animation: fadeUp 0.55s ease 0.35s both; }
-
+.fade-up         { animation: fadeUp 0.55s ease both; }
+.fade-up-delay-1 { animation: fadeUp 0.55s ease 0.05s both; }
+.fade-up-delay-2 { animation: fadeUp 0.55s ease 0.15s both; }
+.fade-up-delay-3 { animation: fadeUp 0.55s ease 0.25s both; }
+.fade-up-delay-4 { animation: fadeUp 0.55s ease 0.35s both; }
 @media (prefers-reduced-motion: reduce) {
   .fade-up, .fade-up-delay-1, .fade-up-delay-2,
   .fade-up-delay-3, .fade-up-delay-4 { animation: none; }
