@@ -44,8 +44,7 @@ export default function Hero() {
             className="font-playfair font-bold text-[#151515]"
             style={{ fontSize:"56px", lineHeight:1.1, marginBottom:"20px" }}
           >
-            Delicious Food<br />
-            for{" "}
+            Delicious Food for{" "}
             <span style={{ fontFamily:"'Dancing Script',cursive", fontWeight:700, color:"#E8600A", fontSize:"1.0em" }}>
               Every Mood
             </span>
@@ -103,18 +102,14 @@ export default function Hero() {
         <div
           className="relative flex items-center justify-end"
           style={{
-            marginRight: "calc(-32px)",
-            height: "100%",
-            minHeight: "464px",
+            marginRight: "calc(-32px)", height: "100%", minHeight: "464px", overflow: "visible",
           }}
         >
           <img
             src={heroImg}
             alt="Delicious food spread with grilled salmon, vegetables and naan"
             style={{
-              width: "100%",
-              height: "auto",
-              maxHeight: "560px",
+              width: "115%", height: "auto", maxHeight: "580px",
               objectFit: "contain",
               objectPosition: "right center",
               display: "block",
@@ -151,8 +146,7 @@ export default function Hero() {
           </p>
           <h1 className="font-playfair font-bold text-[#151515]"
             style={{fontSize:"44px", lineHeight:1.1}}>
-            Delicious Food<br />
-            for{" "}
+            Delicious Food for{" "}
             <span style={{fontFamily:"'Dancing Script',cursive", fontWeight:700, color:"#E8600A"}}>
               Every Mood
             </span>
@@ -211,8 +205,7 @@ export default function Hero() {
           </p>
           <h1 className="font-playfair font-bold text-[#151515]"
             style={{fontSize:"38px", lineHeight:1.15}}>
-            Delicious Food<br />
-            for{" "}
+            Delicious Food for{" "}
             <span style={{fontFamily:"'Dancing Script',cursive", fontWeight:700, color:"#E8600A"}}>
               Every Mood
             </span>
@@ -265,3 +258,4 @@ export default function Hero() {
     </section>
   )
 }
+
